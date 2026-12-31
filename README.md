@@ -17,6 +17,7 @@ This is a maintainer tool. Everything it generates is committed to each reposito
 | Templates | [iMatix GSL](https://github.com/zeromq/gsl) |
 | Run | `generate4.sh` (`generate4.cmd` on Windows) |
 | Generated files | [MAINTAINED.md](MAINTAINED.md) |
+| Architecture | [ARCHITECTURE.md](ARCHITECTURE.md) |
 
 Libbitcoin is a set of cross-platform C++20 libraries for building Bitcoin applications. See [all libraries](https://libbitcoin.org/lib/index.html) and [building from source](https://libbitcoin.org/building/index.html).
 
